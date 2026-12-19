@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=800&color=00E5FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;DSA+%7C+AI+%7C+Web+Development;Building+Ideas+Into+Real+Projects+%F0%9F%9A%80;Learn.+Build.+Break.+Improve.+Repeat.+%E2%9A%A1"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=800&color=00E5FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+%26+Backend+Developer+%F0%9F%92%BB;Cybersecurity+%7C+AI+%7C+Web+Systems;Building+Ideas+Into+Real+Projects+%F0%9F%9A%80;Learn.+Build.+Break.+Improve.+Repeat.+%E2%9A%A1"/>
 </p>
 
 <p align="center">
@@ -17,11 +17,11 @@
     <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF"/>
   </a>
 
-  <a href="https://leetcode.com/vimalroshan08/">
+  <a href="https://leetcode.com/u/vimalroshan08/">
     <img src="https://img.shields.io/badge/LeetCode-050816?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   </a>
 
-  <a href="https://www.linkedin.com/in/vimal-roshan-g-603327382">
+  <a href="https://www.linkedin.com/in/vimalroshan08/">
     <img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
   </a>
 
@@ -45,20 +45,20 @@
 
 ### 🤖 AI & Data Science Student
 
-I'm passionate about **Artificial Intelligence, Data Science, Software Development and Problem Solving**.
+I'm a **B.Tech Artificial Intelligence & Data Science (2025–2029)** student at **V.S.B. College of Engineering Technical Campus**, passionate about **AI/ML, Full-Stack & Backend Systems, Data Analytics, and Cybersecurity**.
 
-I enjoy turning ideas into practical projects and continuously improving my skills through coding, experimentation and real-world development.
+I enjoy turning ideas into practical products and continuously improving my skills through real-world builds, internships, and problem solving.
 
 <br>
 
 ### 🚀 What I'm Working On
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 🧠 Data Structures & Algorithms
-* 💻 Full Stack Web Development
-* 🗄️ Databases & Backend Systems
-* 🔥 Building real-world projects
-* 📚 Learning new technologies
+- 🤖 Applied AI, Machine Learning & AI Agents
+- 🧠 Data Structures, Algorithms & Problem Solving
+- 💻 Full-Stack & Backend Engineering (React, FastAPI, NestJS, Express)
+- 🗄️ Databases & Cloud (PostgreSQL, MongoDB, Supabase, Redis, Cloudflare)
+- 🛡️ Cybersecurity, Threat Detection & Zero-Trust Systems
+- 🔥 Shipping real-world projects & iterating fast
 
 <br>
 
@@ -107,6 +107,49 @@ I enjoy turning ideas into practical projects and continuously improving my skil
 
 ---
 
+# 🛠️ Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🥗 LastBite *(Built & Live)*
+Full-stack food-rescue marketplace connecting local shops with nearby shoppers to reduce food waste—with shopper/shop-owner flows, reservations, pickup windows, admin dashboard, and an AI assistant.
+- **Stack:** React, Vite, NestJS, PostgreSQL, Prisma, Supabase, Upstash Redis, Cloudflare Workers AI
+- **Links:** [Live Demo](https://last-bite-delta.vercel.app) • [GitHub](https://github.com/vimalroshan08-arumai/LastBite)
+
+### ⏱️ Study Sprint *(Built — Vibe-Coded App)*
+Pomodoro study timer paired with a priority task list, daily/weekly focus tracking, custom sounds/reminders, and local device storage.
+- **Links:** [GitHub](https://github.com/vimalroshan08-arumai/Study-Sprint/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 Yapping AI *(Starting Core / Expanding)*
+Conversational AI search assistant that ranks passages from knowledge files, attaches source links, falls back to Cloudflare Search & Wikipedia, and states when sources lack info.
+- **Links:** [GitHub](https://github.com/vimalroshan08-arumai/YAPPER-AI)
+
+### ☁️ Nimbryxa AI *(Private Cloud & Docs)*
+Intelligent private cloud file storage and document-discovery workspace with folder management, expiring share links, AI search, grounded document Q&A, and RLS privacy.
+
+### 🛡️ SecureVerse, NeuroShield & AI CPSI *(In Progress)*
+Active builds focused on AI Cyber-Physical System Inspection (CPSI), real-time telemetry anomaly detection, and microservices threat defense.
+
+</td>
+</tr>
+</table>
+
+---
+
+# 💼 Experience & Highlights
+
+- **AI Intern (Project Intern)** — *Codec Technologies* (Nov–Dec 2026)
+- **Full Stack Web Application Developer Intern (AI Integration)** — *INFOCS Technologies* (June 2026)
+- **Web Developer Intern** — *Codec Technologies Pvt. Ltd.* (June 2026)
+- **Competitive & Simulation Milestones:** **TCS CodeVita Season 13 Global Rank 12,390** • **Tata GenAI Powered Data Analytics Job Simulation (Forage)** • **ISTE Student Member (2025–2029)**
+
+---
+
 # 🧠 What I Do
 
 <table align="center">
@@ -118,7 +161,7 @@ I enjoy turning ideas into practical projects and continuously improving my skil
 
 ### AI / ML
 
-Exploring intelligent systems, machine learning and AI-powered applications.
+Exploring intelligent systems, machine learning, data analytics and AI-powered applications.
 
 </td>
 
@@ -144,11 +187,11 @@ Building responsive applications from frontend to backend.
 
 <td align="center" width="25%">
 
-## 🚀
+## 🛡️
 
-### Projects
+### Security & Systems
 
-Turning ideas into useful real-world products.
+Designing resilient architectures, APIs and threat-aware solutions.
 
 </td>
 
@@ -162,19 +205,19 @@ Turning ideas into useful real-world products.
 ### 🌐 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,vite&theme=dark"/>
 </p>
 
 ### 🖥️ Backend & Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,redis&theme=dark"/>
 </p>
 
-### 🧠 Programming
+### 🧠 Programming & AI/Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,pytorch,tensorflow,docker,linux,aws&theme=dark"/>
 </p>
 
 ### 🛠️ Tools
@@ -205,7 +248,7 @@ Turning ideas into useful real-world products.
 
 <p align="center">
 
-<a href="https://leetcode.com/vimalroshan08/">
+<a href="https://leetcode.com/u/vimalroshan08/">
 
 <img src="https://leetcard.jacoblin.cool/vimalroshan08?theme=dark&font=Karma&ext=activity" width="520"/>
 
@@ -215,7 +258,7 @@ Turning ideas into useful real-world products.
 
 <p align="center">
 
-<a href="https://leetcode.com/vimalroshan08/">
+<a href="https://leetcode.com/u/vimalroshan08/">
 
 <img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-00E5FF?style=for-the-badge&logo=leetcode&logoColor=black"/>
 
@@ -312,11 +355,11 @@ Developing complete applications with **modern frontend, backend, databases and 
 <img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=00E5FF"/>
 </a>
 
-<a href="https://leetcode.com/vimalroshan08/">
+<a href="https://leetcode.com/u/vimalroshan08/">
 <img src="https://img.shields.io/badge/LEETCODE-050816?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
 </a>
 
-<a href="https://www.linkedin.com/in/vimal-roshan-g-603327382">
+<a href="https://www.linkedin.com/in/vimalroshan08/">
 <img src="https://img.shields.io/badge/LINKEDIN-050816?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 
